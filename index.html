@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mr. Robot Academy | Programming & AI Training</title>
+    <title>Mr. Robot Academy for Training, Coding & AI Education</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
     
     <style>
         :root {
@@ -23,7 +23,7 @@
         body {
             background-color: var(--bg-color);
             color: var(--text-color);
-            font-family: 'Inter', sans-serif;
+            font-family: 'Cairo', sans-serif;
             margin: 0;
             padding: 0;
         }
@@ -166,7 +166,7 @@
             font-size: 0.8rem;
             color: #8b949e;
             margin-bottom: 5px;
-            font-family: 'Inter', sans-serif;
+            font-family: 'Cairo', sans-serif;
             direction: ltr;
             text-align: left;
         }
@@ -295,12 +295,12 @@
 </head>
 <body>
 
-    <div class="timer-box" id="timer-box" style="display: none;">Time Left: <span id="timer-display">60:00</span></div>
+    <div class="timer-box" id="timer-box" style="display: none;">Time Remaining: <span id="timer-display">60:00</span></div>
 
     <header>
         <img src="https://i.postimg.cc/H8J4gQj6/image.png" alt="Mr. Robot Academy Logo" class="logo">
         <h1>Mr. Robot Academy</h1>
-        <p>Eng. Andrew Magdy</p>
+        <p>Eng. / Andrew Magdy</p>
         <a href="https://youtube.com/@mrrobotacademy?si=OnsqGekQOfPy-_QL" target="_blank" class="btn btn-youtube">Official YouTube Channel</a>
     </header>
 
@@ -308,7 +308,7 @@
 
         <section class="card" id="lessons-section">
             <div style="display: flex; justify-content: space-between; align-items: center;">
-                <h2>📚 Interactive Explanation & Lectures</h2>
+                <h2>📚 Lecture & Interactive Explanation</h2>
                 <span class="badge" id="lesson-progress">Lesson 1 of 40</span>
             </div>
             
@@ -322,7 +322,7 @@
 
         <section id="quiz-setup" class="card">
             <h2>📝 Comprehensive Interactive JavaScript Quiz (50 Questions)</h2>
-            <p>Please enter your full name to start.</p>
+            <p>Please enter your full name.</p>
             <div class="input-group">
                 <label for="student-name-input">Student Full Name:</label>
                 <input type="text" id="student-name-input" placeholder="Type your full name here...">
@@ -342,24 +342,24 @@
 
             <div class="nav-controls">
                 <button class="btn" id="prev-quiz-btn" onclick="navigateQuiz(-1)">Previous</button>
-                <button class="btn btn-check" id="check-ans-btn" onclick="checkCurrentAnswer()">Verify Answer 🔍</button>
+                <button class="btn btn-check" id="check-ans-btn" onclick="checkCurrentAnswer()">Check Answer 🔍</button>
                 <button class="btn" id="next-quiz-btn" onclick="navigateQuiz(1)">Next</button>
             </div>
 
-            <button type="button" class="btn" style="background-color: var(--success-color); width: 100%; margin-top: 25px;" onclick="submitQuiz()">Confirm & Submit Quiz ✔</button>
+            <button type="button" class="btn" style="background-color: var(--success-color); width: 100%; margin-top: 25px;" onclick="submitQuiz()">Confirm & Submit Final Quiz ✔</button>
         </section>
 
         <section id="result-container" class="card">
-            <h2>🎉 Final Quiz Performance Result</h2>
+            <h2>🎉 Final Quiz Result</h2>
             <p id="score-summary"></p>
 
             <div class="certificate-box" id="certificate">
                 <h2>Official Academy Report</h2>
-                <p>This certifies that the student:</p>
+                <p>This is to certify that the student:</p>
                 <div class="student-name" id="cert-name">Mr. Robot Academy Student</div>
-                <p>has successfully completed the assignments and evaluation for <b>Core JavaScript Fundamentals & Advanced Interactive Debugging</b></p>
-                <p id="cert-score">With a Score of: 100%</p>
-                <div style="margin-top: 30px; font-size: 0.9rem; color: #8892b0;">Performance programmatic validation certified successfully 🤖</div>
+                <p>Has successfully completed all assignments and exams for <b>Core JavaScript Principles & Advanced Interactive Debugging</b></p>
+                <p id="cert-score">Score: 100%</p>
+                <div style="margin-top: 30px; font-size: 0.9rem; color: #8892b0;">Verified and approved programmatically 🤖</div>
             </div>
 
             <div style="text-align: center; margin-top: 25px;">
@@ -371,590 +371,743 @@
     </div>
 
     <script>
-        // --- Interactive Explanation Array (Lessons Data converted to English) ---
         const lessonsData = [
             {
                 title: "1. Magical Comments 💬",
                 level: "Beginner",
                 code: `// This is a comment that the computer will not read\nconsole.log("Hello");`,
-                concept: "Comments are text notes written to explain the code. The JavaScript environment completely ignores them.",
-                realWorld: "Like putting a sticky note on a book page; it doesn't change the actual printed story text.",
-                breakdown: ["The first line starts with //, making it a comment.", "The second line is a normal code execution line."],
-                mental: "Programmers use comments heavily to make codes easily understandable in the future.",
-                mistake: "Forgetting to type the double slashes // causes immediate syntax code crashes.",
-                pro: "You can temporarily disable any line of code using comments while testing your program.",
-                challenge: "Write a comment containing your name in the editor panel and run it."
+                concept: "Comments are texts we write to explain the code, and the JavaScript environment ignores them completely.",
+                realWorld: "Like writing a sticky note on your book that doesn't change its original content.",
+                breakdown: ["The first line starts with // which is a comment.", "The second line is a normal print command."],
+                mental: "Programmers write comments to make the code easier to understand in the future.",
+                mistake: "Forgetting // causes an immediate syntax error.",
+                pro: "Use comments to temporarily disable code during testing.",
+                challenge: "Write a comment with your name in the editor then run the code."
             },
             {
-                title: "2. Smart Code Hiding 🕵️‍♂️",
+                title: "2. Smart Hiding of Code 🕵️‍♂️",
                 level: "Beginner",
                 code: `// console.log("Hidden Message");\nconsole.log("Visible Message");`,
-                concept: "Any live active line of code can be turned into a comment to temporarily prevent its execution.",
-                realWorld: "Like clicking the 'Hide Post' feature button on social media apps.",
-                breakdown: ["The first line is safely disabled via the double slashes //.", "The second line is fully active and outputs the phrase."],
-                mental: "Commenting out is a massive troubleshooting superpower for software developers.",
-                mistake: "Leaving massive amounts of old hidden dead code turns your final files into a messy layout.",
-                pro: "This standard industry technique is widely known as 'Commenting Out'.",
-                challenge: "Remove the // slashes from the first line to uncover the hidden secret message!"
+                concept: "Code can be turned into a comment to temporarily prevent its execution.",
+                realWorld: "Like the hide post button on Facebook.",
+                breakdown: ["The first line is disabled due to //.", "The second line works and prints the message."],
+                mental: "Commenting is a powerful control tool for developers during inspection.",
+                mistake: "Leaving old disabled code ruins the appearance of your final file.",
+                pro: "This process is called 'Commenting Out'.",
+                challenge: "Remove // from the first line and make the hidden message appear!"
             },
             {
-                title: "3. Printing Text Greetings 📢",
+                title: "3. Printing Text & Greetings 📢",
                 level: "Beginner",
                 code: `console.log("Good Morning");`,
-                concept: "The console.log() method is designed to print structural text logs out inside the dashboard console.",
-                realWorld: "Similar to the welcome digital boards at subway train stations or storefront entries.",
-                breakdown: ["We triggered the printing console command to display a friendly greeting text statement."],
-                mental: "The system prints exactly what you provide inside the quote signs literally.",
-                mistake: "Capitalizing the first letter like Console.log will throw a broken error reference.",
-                pro: "Every separate console.log command outputs data automatically onto a brand-new line.",
-                challenge: "Modify the text to print 'Welcome Students of Mr. Robot Academy' inside the editor."
+                concept: "The console.log() command displays text messages in the dashboard console.",
+                realWorld: "Like the welcome screens on metro signs or shops.",
+                breakdown: ["We called the print command to output a welcoming text."],
+                mental: "The computer executes exactly what you command it to do inside quotation marks.",
+                mistake: "Writing Console.log with a capital C causes an error.",
+                pro: "Each console.log automatically creates a new line in the console.",
+                challenge: "Change the message to 'Welcome Mr. Robot Academy students'."
             },
             {
                 title: "4. Developers Environment & Favorite Language 💻",
                 level: "Beginner",
                 code: `console.log("JavaScript");`,
-                concept: "Printing independent standalone terms to identify the current structural technology framework.",
-                realWorld: "Selecting the preferred system interface language during the first startup configuration.",
-                breakdown: ["The program outputs the exact name of the most popular web programming language globally."],
-                mental: "Plain technical text inputs are technically referred to as 'Strings' in development.",
-                mistake: "Forgetting to wrap your string terms within opening and closing quotes.",
-                pro: "JavaScript remains the absolute undisputed foundational language powering the global web architecture.",
-                challenge: "Print the phrase 'Programming' in your preferred native language in the editor."
+                concept: "Printing single words to identify the current workspace environment.",
+                realWorld: "Setting the interface language when running any program for the first time.",
+                breakdown: ["The program prints the name of the most widely used programming language in the world."],
+                mental: "Texts are called 'Strings' in programming languages.",
+                mistake: "Forgetting quotation marks around text words.",
+                pro: "JavaScript is the undisputed core language of the web.",
+                challenge: "Print the word 'Programming' inside the editor."
             },
             {
-                title: "5. Coding Passion & Fun 🎯",
+                title: "5. The Joy & Passion of Coding 🎯",
                 level: "Beginner",
                 code: `console.log("Programming is Fun");`,
-                concept: "Printing extended contextual paragraphs containing multiple spaces and characters correctly.",
-                realWorld: "Displaying motivational branding slogans inside popular commercial mobile software apps.",
-                breakdown: ["The string structure prints completely while perfectly keeping all internal character spacings intact."],
-                mental: "Spaces located inside quotes count as concrete characters within code execution.",
-                mistake: "Leaving wild empty character spaces outside quotes breaks command structural logic.",
-                pro: "Always ensure your primary application outputs are highly engaging and readable for users.",
-                challenge: "Append an exclamation mark (!) to the end of the text and trigger the engine."
+                concept: "Printing long sentences that contain multiple spaces and gaps.",
+                realWorld: "Displaying motivational slogans in apps and games.",
+                breakdown: ["The text prints fully, preserving precise spacing between words."],
+                mental: "Spaces inside quotation marks are counted as part of the literal text.",
+                mistake: "Placing a space outside quotation marks breaks and corrupts the code.",
+                pro: "Always make your program interfaces cheerful and understandable to the user.",
+                challenge: "Add an exclamation mark (!) at the end of the sentence and run the code."
             },
             {
-                title: "6. Target Audience Identification 🎓",
+                title: "6. Specifying Target Groups 🎓",
                 level: "Beginner",
                 code: `console.log("First Secondary");`,
-                concept: "Utilizing console logging functions to filter or identify student classroom profiles.",
-                realWorld: "Printing specific classroom levels on academic performance tracking sheets.",
-                breakdown: ["The terminal logs the targeted text statement for first year secondary students accurately."],
-                mental: "Hardcoded strings remain permanently static unless explicitly modified by the developer.",
-                mistake: "Forgetting to put the closing parenthesis symbol ) at the end of console commands.",
-                pro: "Proper structural alignment of user text outputs ensures excellent human experience metrics.",
-                challenge: "Update the log statement to read 'Second Secondary' to prepare for next year's launch."
+                concept: "Using the print command to identify targeted student data or grades.",
+                realWorld: "Printing the certificate type or class grade on a student's daily report card.",
+                breakdown: ["Clearly prints the dedicated text for First Secondary students."],
+                mental: "Text data is static and does not change unless you manually edit it.",
+                mistake: "Forgetting the closing parenthesis of console.log.",
+                pro: "Organization in writing text makes it easier for the end user to read.",
+                challenge: "Change the text to 'Second Secondary' to prepare for next year."
             },
             {
-                title: "7. Basic Whole Integers 🔢",
+                title: "7. Simple Integers 🔢",
                 level: "Beginner",
                 code: `console.log(10);`,
-                concept: "Printing standard whole number parameters directly without relying on quotation marks.",
-                realWorld: "Displaying the remaining life counts or attempt allowances to a gamer.",
-                breakdown: ["The layout processes this item purely as a 'Number' data type rather than display text."],
-                mental: "Working with raw number types unlocks the door to mathematical operations.",
-                mistake: "Wrapping mathematical numbers inside quotation marks when you intend to compute them later.",
-                pro: "Pure numerical structures utilize less operational hardware memory allocations.",
-                challenge: "Change the number 10 to match your personal lucky number and hit execute."
+                concept: "Printing whole numbers directly without needing quotation marks.",
+                realWorld: "Displaying the number of remaining attempts in a game to the user.",
+                breakdown: ["The computer reads the value as a real numerical value (Number), not text format."],
+                mental: "Dealing with numbers opens the door to subsequent mathematical operations.",
+                mistake: "Placing quotation marks around the number if you intend to use it in math.",
+                pro: "Raw numbers in JavaScript save memory space.",
+                challenge: "Change the number 10 to your lucky number and run the editor."
             },
             {
-                title: "8. Hundreds & Completed Numbers 💯",
+                title: "8. Hundreds and Complete Numbers 💯",
                 level: "Beginner",
                 code: `console.log(100);`,
-                concept: "Printing larger triple-digit configurations with absolute accuracy in terminal workflows.",
-                realWorld: "Displaying device battery statuses exactly when reaching a full operational charge capacity.",
-                breakdown: ["The system logs the numerical value 100 instantly into the virtual output dashboard space."],
-                mental: "JavaScript handles integers effortlessly regardless of the value size, provided no weird characters are present.",
-                mistake: "Adding comma separators inside code numbers like (10,0) produces severe syntax errors.",
-                pro: "Numbers render in distinctive color outputs inside real consoles to stand out from text strings.",
-                challenge: "Print the numerical value 500 and examine the direct output display changes."
+                concept: "Printing numbers consisting of three or more digits with complete precision.",
+                realWorld: "Displaying battery charge when it reaches its full capacity.",
+                breakdown: ["The number 100 is printed directly into the virtual console."],
+                mental: "JavaScript doesn't care about the size of the integer as long as it's written without strange symbols.",
+                mistake: "Writing a thousands comma like (10,0); this is a catastrophic coding error.",
+                pro: "Numbers are displayed in a distinct color in the real console to differentiate them from text.",
+                challenge: "Print the number 500 and watch the immediate result."
             },
             {
-                title: "9. Documenting Years & Timestamps 📅",
+                title: "9. Documenting Years & Ages 📅",
                 level: "Beginner",
                 code: `console.log(2026);`,
-                concept: "Managing modern timeline dates and historical milestones as active numerical values inside scripts.",
-                realWorld: "Automating copyright timeline year changes inside website footer sections.",
-                breakdown: ["The software prints the current year 2026 as an authentic numerical data entity."],
-                mental: "Years are numbers; subtracting them lets you figure out age or elapsed time gaps.",
-                mistake: "Storing timeline numbers inside string text containers prevents mathematical age evaluations.",
-                pro: "Always use standard global standard numeric characters within your system algorithms.",
-                challenge: "Print your birth year and subtract it mentally from 2026 to see your real-time age."
+                concept: "Dealing with years and dates as correct numerical values inside the code.",
+                realWorld: "Automatically updating the current year at the bottom of websites.",
+                breakdown: ["The current year 2026 is printed as a real numerical value."],
+                mental: "Years are numbers that can be subtracted to calculate age or time differences.",
+                mistake: "Writing the date inside quotation marks loses the ability to calculate time differences.",
+                pro: "Always make sure to use standard Western digits in your code.",
+                challenge: "Print your birth year and subtract it mentally from 2026 to find your age."
             },
             {
-                title: "10. Precision Decimal Values (Floats) 📐",
+                title: "10. Precise Floating-Point Numbers 📐",
                 level: "Beginner",
                 code: `console.log(3.14);`,
-                concept: "Printing values containing fraction balances using standard dot decimal notations.",
-                realWorld: "Calculating the exact geometric area of circular designs using the mathematical Pi value.",
-                breakdown: ["The period character acts as the structural divider between whole and partial balances."],
-                mental: "Computers handle decimals with high precision to execute architectural computations.",
-                mistake: "Using commas instead of periods like (3,14) ruins the calculation parser engine.",
-                pro: "Both whole integers and fractional floats belong to a single data type family in JavaScript: Number.",
-                challenge: "Print a decimal metric representing your target academic grade average (e.g., 9.5)."
+                concept: "Printing numbers containing decimal fractions using a dot (.).",
+                realWorld: "Calculating the area of a circle in mathematics using the approximate value of Pi.",
+                breakdown: ["The dot is used to separate the whole number from the decimal fraction."],
+                mental: "The computer handles fractions with ultra-high accuracy to calculate engineering equations.",
+                mistake: "Using a regular comma (,) instead of a dot (.) to represent a decimal fraction.",
+                pro: "Decimal and integer types in JavaScript fall under one single type: Number.",
+                challenge: "Print your favorite decimal number (like 9.5) and run it."
             },
             {
-                title: "11. The Illusion of Text Numbers 🎭",
+                title: "11. The Illusion of Textual Numbers 🎭",
                 level: "Beginner",
                 code: `console.log("100");`,
-                concept: "Recognizing that wrapping any live number inside quotes kills its calculation capabilities completely.",
-                realWorld: "Like printing a player's jersey number on a football uniform; it's a visual label, not a math value.",
-                breakdown: ["Despite looking like 100, JavaScript treats it as a string of alphabetic symbols."],
-                mental: "Quotes act as an insulating wall that completely blocks mathematical computation forces.",
-                mistake: "Mistaking \"100\" for an authentic numeric value and trying to mathematically add values to it.",
-                pro: "Use text string number styles exclusively for data elements that won't require math, like telephone numbers.",
-                challenge: "Input your contact phone number string inside quotes and print it out now."
+                concept: "Understanding that any number placed inside quotation marks immediately becomes mathematically dead text.",
+                realWorld: "Like printing a football player's jersey number; it is just a shape/label.",
+                breakdown: ["Although it is 100, JavaScript sees it as ordered characters, not a number."],
+                mental: "Quotation marks are a wall that completely isolates the mathematical power of numbers.",
+                mistake: "Considering \"100\" a real number and trying to add it to another number.",
+                pro: "Use text numbers only for data that will never enter calculations, such as phone numbers.",
+                challenge: "Write your phone number inside quotation marks and print it in the editor."
             },
             {
-                title: "12. The Pure Numeric Reality 🦾",
+                title: "12. The Raw Numerical Truth 🦾",
                 level: "Beginner",
                 code: `console.log(100);`,
-                concept: "Contrasting an authentic active number against text string styles to highlight processing behaviors.",
-                realWorld: "Your real banking cash balance must operate as an authentic number to support deposits and withdrawals.",
-                breakdown: ["This is a raw 100 number configuration, ready to jump into any intense calculation.",],
-                mental: "No quotation symbols around digits = maximum calculation power and instant computing.",
-                mistake: "Assuming string text digits and raw digits behave the same because they look similar on screen.",
-                pro: "Keep in mind: your engine tracking algorithms read internal item identities, not superficial styles.",
-                challenge: "Run this module sequence and compare it with the previous lesson to view the behavioral contrast."
+                concept: "Comparing real numbers with stylistic code text to clarify the core difference.",
+                realWorld: "Your bank account balance must be a real number to allow withdrawals and deposits.",
+                breakdown: ["This is the real number 100, ready to enter any mathematical battle."],
+                mental: "Without quotation marks = full mathematical power and instant calculation.",
+                mistake: "Confusing the visual output of \"100\" and 100 on ordinary screens.",
+                pro: "Remember: Your code is smart and knows data types even if outputs look identical.",
+                challenge: "Run this lesson and compare it with the previous one to see the concept yourself."
             },
             {
-                title: "13. Instant Addition Computations ➕",
+                title: "13. Instant Mathematical Addition ➕",
                 level: "Beginner",
                 code: `console.log(5 + 3);`,
-                concept: "Executing basic math addition formulas instantly between two bare numeric digits.",
-                realWorld: "Adding instant bonus event score accomplishments straight to a player's total account balance.",
-                breakdown: ["The processor computes 5 plus 3 first to generate 8, then outputs the single 8 result."],
-                mental: "All mathematical data resolution finishes inside the processor chip before text lands on screen.",
-                mistake: "Wrapping the equation inside quotes like \"5 + 3\", which logs it raw without compiling math.",
-                pro: "The plus symbol (+) acts as the fundamental calculation engine for addition workflows.",
-                challenge: "Compute the combined total summary of 45 + 55 inside the evaluation console."
+                concept: "Performing a regular addition operation directly between two raw integers.",
+                realWorld: "Adding current bonus points to a player's total balance.",
+                breakdown: ["The computer adds 5 and 3 first to produce 8.", "Then it prints the number 8 alone."],
+                mental: "Arithmetic processing happens in the processor before text output goes to the console.",
+                mistake: "Placing quotes around the operation like \"5 + 3\", printing it exactly as text without calculating.",
+                pro: "The (+) sign is the fundamental operator for simple and complex addition.",
+                challenge: "Calculate the sum of 45 + 55 in the editor right now."
             },
             {
-                title: "14. Compounding Double Digits 🚀",
+                title: "14. Number Doubling & Large Addition 🚀",
                 level: "Beginner",
                 code: `console.log(10 + 20);`,
-                concept: "Aggregating multiple multi-digit numeric fields together inside a single fast command framework.",
-                realWorld: "Summing up multiple retail items with varying price points at a store checkout counter.",
-                breakdown: ["The program combines values 10 and 20 into a single consolidated numeric sum of 30."],
-                mental: "JavaScript engine calculation processes have no speed limits for normal integer operations.",
-                mistake: "Leaving massive structural blank spaces inside digit groupings, breaking clean visual tracking.",
-                pro: "Format your math blocks beautifully to ensure effortless future reading for team engineering partners.",
-                challenge: "Adjust the values to compute the total calculation balance of 120 + 80."
+                concept: "Adding tens and larger values in a single line of code with extreme speed.",
+                realWorld: "Calculating total price when buying two candies with different costs.",
+                breakdown: ["The mathematical values 10 and 20 are combined to yield the value 30."],
+                mental: "There are no limits to the speed of calculating numbers in advanced JavaScript.",
+                mistake: "Leaving forgotten spaces between numbers and symbols can hinder visual reading.",
+                pro: "Keep your code clean and organized for your comfort and that of other developers.",
+                challenge: "Change the numbers to calculate a balance addition of 120 + 80."
             },
             {
-                title: "15. Breaking the Hundreds Boundary ⚡",
+                title: "15. Breaking the Hundreds Barrier Arithmetically ⚡",
                 level: "Beginner",
                 code: `console.log(100 + 50);`,
-                concept: "Running advanced math formulas over 100 to verify structural compilation fluidity.",
-                realWorld: "Aggregating all your final separate semester course grades together at the end of the year.",
-                breakdown: ["The engine binds 100 and 50 together to output the final 150 result in the blinking of an eye."],
-                mental: "Processing chips don't get tired from scaling numbers; the operational laws remain perfectly identical.",
-                mistake: "Trying to mix localized monetary text labels inside equations like writing (100 + 50 USD).",
-                pro: "Text details ruin math pipelines; evaluate your numbers first and attach styling labels afterward.",
-                challenge: "Total up your fantasy milestone grades by evaluating 180 + 170."
+                concept: "Executing arithmetic operations above the hundred barrier to confirm processor flexibility.",
+                realWorld: "Calculating the grand total of academic course marks at the end of the year.",
+                breakdown: ["Adds 100 with 50 to print the final value 150 in the blink of an eye."],
+                mental: "Computers do not get tired of large numbers; the rules remain constant always.",
+                mistake: "Trying to place currency symbols inside calculations like (100 + 50 USD).",
+                pro: "Text symbols corrupt mathematical operations; calculate first, then add symbols later.",
+                challenge: "Calculate your imaginary total marks: 180 + 170."
             },
             {
-                title: "16. Subtraction Mechanics ➖",
+                title: "16. Engineering Code Subtraction ➖",
                 level: "Beginner",
                 code: `console.log(20 - 5);`,
-                concept: "Employing the minus symbol (-) to run subtraction operations and discover remaining differences.",
-                realWorld: "Deducting active promotional discount coupon amounts from a customer's final billing invoice.",
-                breakdown: ["The script takes 5 away from 20, immediately updating the console layout with the value 15."],
-                mental: "Subtraction operates in the exact same priority lane as addition, parsing from left to right.",
-                mistake: "Accidentally switching item sides, resulting in unexpected negative values.",
-                pro: "Keep your highest initial number on the left block side if you want a classic positive outcome.",
-                challenge: "Evaluate the outcome of 100 - 45 inside the live Mr. Robot sandbox script engine."
+                concept: "Using the minus sign (-) to subtract values and find the numerical remainder.",
+                realWorld: "Deducting a coupon value from the viewer's total invoice.",
+                breakdown: ["Subtracts 5 from 20, producing and printing the value 15 in the visual console."],
+                mental: "Subtraction is the reverse of addition and executes with the same priority from left to right.",
+                mistake: "Reversing subtraction sides accidentally, resulting in unwanted negative numbers.",
+                pro: "Always ensure the larger number is on the left if you want a traditional positive result.",
+                challenge: "Calculate the output of 100 - 45 in the live Mr. Robot editor."
             },
             {
-                title: "17. Calculating Major Discount Reductions 💸",
+                title: "17. Calculating Large Clearances & Discounts 💸",
                 level: "Beginner",
                 code: `console.log(100 - 25);`,
-                concept: "Applying structural subtractions on hundreds to simulate transactional e-commerce functions.",
-                realWorld: "Applying a 25 EGP discount to celebrate the grand opening of the learning academy.",
-                breakdown: ["The math subtracts 25 from 100, providing the user with a fresh updated value of 75."],
-                mental: "Financial apps are entirely powered by sequential, interconnected addition and subtraction equations.",
-                mistake: "Accidentally entering duplicate minus marks together without realizing.",
-                pro: "Math formulas chain smoothly like 100 - 25 - 5; the processor compiles them sequentially.",
-                challenge: "Try chaining three numbers together in the workspace and track the live behavior."
+                concept: "Applying subtraction operations on whole hundreds to simulate commercial discounts.",
+                realWorld: "Applying a 25-pound discount on the occasion of the grand opening of the academy.",
+                breakdown: ["The operation subtracts 25 from 100 to show the user the new price: 75."],
+                mental: "Financial programs rely heavily on successive, interconnected subtraction and addition equations.",
+                mistake: "Accidentally writing two consecutive minus signs.",
+                pro: "Arithmetic operations can be chained like 100 - 25 - 5, and the computer will calculate precisely.",
+                challenge: "Try subtracting three consecutive numbers in the editor and watch the live result."
             },
             {
-                title: "18. Rapid Subtraction for Entry Levels 📉",
+                title: "18. Rapid Subtraction for Simple Levels 📉",
                 level: "Beginner",
                 code: `console.log(50 - 10);`,
-                concept: "Simplifying foundational subtraction processes to train basic computational logical patterns.",
-                realWorld: "Reducing a player's total current health bar balance after taking hit damage from an obstacle.",
-                breakdown: ["Ten points are decremented from the initial 50 total pool, rendering a sharp 40 outcome."],
-                mental: "Gaming frameworks use subtraction workflows to update health values in real time.",
-                mistake: "Writing numbers using non-standard localized shapes, preventing compilation entirely.",
-                pro: "Consistently stick to standard global engineering numbers within code scripts.",
-                challenge: "Tune the values inside the file to guide the final resolved outcome exactly to 0."
+                concept: "Simplifying subtraction operations to train the programming mindset for beginners.",
+                realWorld: "Reducing the number of remaining lives for a player when colliding with an obstacle in a game.",
+                breakdown: ["10 marks are deducted from the total value 50 to yield and print 40."],
+                mental: "Games rely on subtraction to constantly change the hero's health bar.",
+                mistake: "Writing numbers in localized symbols or non-standard scripts stops execution completely.",
+                pro: "Always use standard Western Arabic numerals approved in developer languages.",
+                challenge: "Make the result output 0 by modifying the numbers wisely."
             },
             {
-                title: "19. The Power of Multiplication ✖️",
+                title: "19. Power of Code Multiplication ✖️",
                 level: "Beginner",
                 code: `console.log(5 * 6);`,
-                concept: "Utilizing the asterisk character (*) to perform multiplication and scale values rapidly.",
-                realWorld: "Calculating combined geometric areas or doubling total score values for outstanding players.",
-                breakdown: ["The asterisk means multiply. The system multiplies 5 by 6 to yield an outstanding 30."],
-                mental: "Programming environments do not recognize the traditional (×) symbol; the asterisk is the multiplier king.",
-                mistake: "Typing a lowercase character 'x' instead of the asterisk, freezing code execution with bugs.",
-                pro: "Multiplication is incredibly optimized inside modern processing units and graphics cards.",
-                challenge: "Compute the multiplication product of 7 * 8 and witness the computing speed."
+                concept: "Using the asterisk sign (*) to perform multiplication and double numbers.",
+                realWorld: "Calculating total area or repeating rewards for outstanding players.",
+                breakdown: ["The asterisk means multiplication; it calculates 5 times 6 and prints the product 30."],
+                mental: "The computer does not know the traditional (×) sign; the asterisk is the queen of multiplication here.",
+                mistake: "Using the small letter x instead of the asterisk, freezing the code and showing an error.",
+                pro: "Multiplication is one of the fastest operations processed inside modern GPUs and CPUs.",
+                challenge: "Calculate the multiplication table of 7 * 8 and run the code to verify browser intelligence."
             },
             {
-                title: "20. Advanced Scaling Computations 💎",
+                title: "20. Advanced Calculations & Multiples 💎",
                 level: "Beginner",
                 code: `console.log(8 * 7);`,
-                concept: "Reinforcing advanced multiplication tables using intelligent real-time terminal systems.",
-                realWorld: "Calculating score rewards when gathering 8 golden coins worth 7 points each.",
-                breakdown: ["The machine processes 8 times 7 and prints out the final calculation of 56 instantly."],
-                mental: "Multiplication saves us from writing out long, repetitive, and boring addition loops.",
-                mistake: "Misplacing the asterisk symbol or leaving it hanging at the edge of a line without a number.",
-                pro: "Multiplication naturally takes priority over addition and subtraction in standard code math order.",
-                challenge: "Evaluate the product of 12 multiplied by 12 right inside the dynamic console block."
+                concept: "Confirming retention and understanding of advanced multiplication tables via dashboards.",
+                realWorld: "Calculating total points when collecting 8 gold pieces, each worth 7 points.",
+                breakdown: ["The computer multiplies 8 by 7 and outputs the final value 56 instantly."],
+                mental: "Multiplication saves us from writing long, tedious repetitive addition operations.",
+                mistake: "Mixing the placement of the asterisk or placing it at the end of the line without an following number.",
+                pro: "Multiplication precedes addition and subtraction in automatic mathematical operator precedence.",
+                challenge: "Calculate the multiplication of 12 times 12 inside the live box now."
             },
             {
-                title: "21. Massive Multiplication Jumps 🌟",
+                title: "21. The Grand Multiplication Leap 🌟",
                 level: "Beginner",
                 code: `console.log(12 * 4);`,
-                concept: "Scaling values beyond simple single digits to expand computational logical thinking.",
-                realWorld: "Finding total course hours for an academy program spanning 4 levels at 12 hours each.",
-                breakdown: ["The program executes 12 scaled by 4 to print a final definitive count of 48."],
-                mental: "Coding maximizes efficiency; complex equations are solved in less than a microsecond.",
-                mistake: "Accidentally separating single values with blank spaces like writing (1 2 * 4).",
-                pro: "Keep your operational digit structures tightly grouped together as clean numeric blocks.",
-                challenge: "Calculate total months across 5 full years by multiplying 5 * 12 inside the editor."
+                concept: "Multiplying numbers beyond simple single digits to expand comprehension.",
+                realWorld: "Calculating total course hours if it consists of 4 levels, each level taking 12 hours.",
+                breakdown: ["12 multiplied by 4 is calculated to print the decisive final output 48."],
+                mental: "Programming shortens time; complex operations take less than a millionth of a second.",
+                mistake: "Placing extra spaces that break the number itself like (1 2 * 4).",
+                pro: "Symbols and numbers must be written connected as clear, specific numerical blocks.",
+                challenge: "Calculate the total months in 5 years by multiplying 5 * 12 in the editor."
             },
             {
-                title: "22. Division Mechanics ➗",
+                title: "22. Code Division Engineering ➗",
                 level: "Beginner",
                 code: `console.log(20 / 5);`,
-                concept: "Employing the forward slash character (/) to divide values equally and distribute numbers.",
-                realWorld: "Splitting a tournament cash prize pool evenly among all members of the winning team.",
-                breakdown: ["The forward slash denotes division; dividing 20 by 5 prints out an even outcome of 4."],
-                mental: "Computers do not read traditional (÷) marks; the forward slash is the default developer substitute.",
-                mistake: "Accidentally typing a backward slash (\\), which instantly breaks your math script operations.",
-                pro: "The technical industry term for the division code character is the 'Forward Slash'.",
-                challenge: "Divide 100 EGP among 4 close friends using the / mark and verify the balance outcome."
+                concept: "Using the forward slash (/) to divide numbers equally and distribute values.",
+                realWorld: "Dividing a cash prize equally among members of a championship-winning team.",
+                breakdown: ["The forward slash means division; 20 is divided by 5 to print the output 4."],
+                mental: "The computer does not understand the traditional division symbol (÷); the forward slash is the alternative.",
+                mistake: "Using the backward slash (\\) by mistake, which breaks the arithmetic operation completely.",
+                pro: "The division operator is called the Forward Slash.",
+                challenge: "Divide 100 dollars among 4 friends using the division operator / and see the result."
             },
             {
-                title: "23. Decimal Divisions & Large Benchmarks 🎯",
+                title: "23. Decimal Division & Completed Hundreds 🎯",
                 level: "Beginner",
                 code: `console.log(100 / 10);`,
-                concept: "Applying division workflows to large hundreds to handle data filtering and percentages smoothly.",
-                realWorld: "Determining monthly installment fees for a smartphone priced at 1000 over a 10-month plan.",
-                breakdown: ["The script slices 100 by 10, showing a mathematically flawless response output of 10."],
-                mental: "Dividing values by 10 naturally trims trailing zeros inside the smart processor layout.",
-                mistake: "Attempting division by zero, which results in a problematic 'Infinity' state.",
-                pro: "Always safeguard your application equations to prevent zero values from landing in the denominator slot.",
-                challenge: "Try dividing 50 by 0 in the active terminal to witness how the engine handles infinity values!"
+                concept: "Applying division to large values to facilitate filtering and percentages.",
+                realWorld: "Knowing the monthly installment value for a phone worth 1000 across 10 months.",
+                breakdown: ["100 is divided by 10, printing the complete mathematical result 10."],
+                mental: "Dividing by 10 cuts zeroes automatically in the mind of the smart code compiler.",
+                mistake: "Division by zero, which may produce a value called Infinity.",
+                pro: "Always beware of making the denominator zero in any code equation you create.",
+                challenge: "Try dividing 50 by 0 in the editor to see how the computer handles infinity!"
             },
             {
-                title: "24. Harmonious Even Division Models 🌀",
+                title: "24. Harmonious and Easy Division Table 🌀",
                 level: "Beginner",
                 code: `console.log(36 / 6);`,
-                concept: "Validating balanced, clean number division configurations inside functional applications.",
-                realWorld: "Distributing 36 students evenly across 6 academy classrooms to maintain top learning quality.",
-                breakdown: ["The code divides 36 by 6 to yield a predictable clean 6 output inside the console tracker."],
-                mental: "Software solutions empower managers to organize and distribute real-world assets intelligently.",
-                mistake: "Placing your arithmetic targets outside of command parenthesis areas.",
-                pro: "Clean divisions leave no messy floating decimal points, creating super smooth user interfaces.",
-                challenge: "Compute the clean structural division of 81 split by 9 inside the live script panel."
+                concept: "Confirming skills of fair distribution for harmonious square numbers in code.",
+                realWorld: "Distributing 36 students into 6 classes equally inside the academy for educational quality.",
+                breakdown: ["Divides 36 by 6 to output the expected result 6 in the console panel."],
+                mental: "Programming helps managers organize and distribute resources smartly.",
+                mistake: "Forgetting to place numbers within the circular parentheses of the command.",
+                pro: "Clean division leaves no decimal fractions and is smooth for user interfaces.",
+                challenge: "Calculate the quotient of 81 divided by 9 in the live developer box."
             },
             {
-                title: "25. Binding Text Strings with Raw Ages 🔗",
+                title: "25. Merging Text with Real Ages 🔗",
                 level: "Beginner",
-                code: `console.log("Age = " + 15);`,
-                concept: "Merging text characters with pure numeric values to output automated human-readable phrases.",
-                realWorld: "Generating an automated age report readout sheet for display inside a student's profile page.",
-                breakdown: ["The plus mark changes roles here to combine text and numbers into one final text statement: 'Age = 15'."],
-                mental: "When adding a string to a number, JavaScript converts the number to text and glues them together.",
-                mistake: "Forgetting to add a space inside the text quotes, causing values to crowd together like 'Age=15'.",
-                pro: "This powerful text-binding programming method is globally referred to as 'String Concatenation'.",
-                challenge: "Update the configuration text block to show your actual age value inside the active window area."
+                code: `console.log("Age = " + 16);`,
+                concept: "Understanding 'Concatenation', which is pasting texts next to numbers using the (+) sign.",
+                realWorld: "Displaying the user's age on their profile page in a readable and organized way (Age = 16).",
+                breakdown: ["The computer sees text, followed by a + sign and a number.", "It pastes the number directly next to the text as a single message."],
+                mental: "The (+) sign here does not add mathematically; it turns into a programming glue for layout.",
+                mistake: "Expecting addition; the text side forces everything to transform into a text string.",
+                pro: "Leave a space inside the text quotes before closing it to ensure words don't stick to the number.",
+                challenge: "Change the number 16 to your actual current age and see the greeting message format."
+            },
+            {
+                title: "26. Displaying Scores & Grades to Users 🏆",
+                level: "Beginner",
+                code: `console.log("Score = " + 95);`,
+                concept: "Building leaderboard messages and displaying test scores interactively.",
+                realWorld: "Showing your final score immediately after correcting the interactive quiz at the academy.",
+                breakdown: ["The text word is combined with the excellent numerical score 95."],
+                mental: "The user does not see the code; they only see the beautifully combined output crafted with passion.",
+                mistake: "Forgetting the (+) sign between text and number, separating the code and causing a complete crash.",
+                pro: "Concatenation is your primary tool for smart visual communication with users in games.",
+                challenge: "Make your score appear complete as Score = 100 by editing the number in the code area."
+            },
+            {
+                title: "27. Reading Temperature and Climate 🌡️",
+                level: "Beginner",
+                code: `console.log("Temperature = " + 35);`,
+                concept: "Applying text concatenation to display readings from sensors and environmental metrics.",
+                realWorld: "Developing a smart weather app that reads current temperature and shows it to citizens.",
+                breakdown: ["Pastes the text label for temperature with the real number coming from sensor 35."],
+                mental: "Sensors give raw numbers, and programming converts them into human-comprehensible sentences.",
+                mistake: "Writing the word Temperature outside quotation marks.",
+                pro: "Always make your code reflect real-life readings from daily life.",
+                challenge: "Change the value to represent winter weather represented by the number 15."
+            },
+            {
+                title: "28. Tracking Single Game Levels 🎮",
+                level: "Beginner",
+                code: `console.log("Level " + 5);`,
+                concept: "Merging keyword markers to identify player progress within game environments.",
+                realWorld: "Showing the user's current level at the top of the game screen to encourage them.",
+                breakdown: ["The word Level is pasted with the level number 5 to produce an appealing, unified text."],
+                mental: "Numbers change with player victories; text remains static, always welcoming them.",
+                mistake: "Forgetting to leave a space after the word Level, making the output appear stuck together as Level5.",
+                pro: "Professional visual formatting makes a huge difference in User Experience (UX).",
+                challenge: "Add an extra space and make the level jump to number 10 in the live editor."
+            },
+            {
+                title: "29. Organizing Pages of Books & Booklets 📖",
+                level: "Beginner",
+                code: `console.log("Page " + 12);`,
+                concept: "Using simple text concatenation to organize book indexes and digital browsing systems.",
+                realWorld: "Displaying current page number at the bottom of an e-reader for curriculum books.",
+                breakdown: ["The page indicator word is combined with the correct numerical identifier 12."],
+                mental: "Numerical data is easily incremented by 1 with each button click to change pages.",
+                mistake: "Accidentally placing two plus signs (++) instead of a single concatenation sign (+).",
+                pro: "Code merging is highly flexible and accommodates words in various global languages.",
+                challenge: "Change the code to print 'Page 40' as a signal to complete explanation points successfully later."
+            },
+            {
+                title: "30. Calculating Live Sports Match Scores ⚽",
+                level: "Beginner",
+                code: `console.log("Football Team Score = " + (2 + 1));`,
+                concept: "Merging text with an arithmetic operation protected by parentheses to ensure math executes first.",
+                realWorld: "Updating the match goals dashboard immediately after a new goal is scored.",
+                breakdown: ["The computer goes to parentheses first, adding 2 + 1 to yield 3.", "Then it pastes the result with text to print smartly."],
+                mental: "Parentheses provide absolute protection and priority for arithmetic operations to occur before concatenation.",
+                mistake: "Forgetting protection parentheses around (2 + 1), causing a text printing disaster appearing as 21!",
+                pro: "Professional developers protect vital calculations with parentheses to prevent annoying bugs.",
+                challenge: "Run code, then try removing parentheses to see yourself how the result changes to 21 and learn!"
+            },
+            {
+                title: "31. Calculating Total Trip Cost 🚌",
+                level: "Beginner",
+                code: `console.log("Trip Cost = " + (50 * 30));`,
+                concept: "Merging text with a multiplication operation protected by parentheses to calculate complex total costs.",
+                realWorld: "Calculating grand price for a trip including 50 students, cost per individual being 30 pounds.",
+                breakdown: ["50 is multiplied by 30 inside parentheses first to yield the real financial value 1500.", "Then the phrase is merged and completely printed for the monitoring user."],
+                mental: "The computer collapses the complex value inside parentheses to a single value before outputting.",
+                mistake: "Placing another text inside math parentheses ruins the intended mathematical multiplication.",
+                pro: "Always use parentheses in purchase invoices to ensure safety of your customers' funds.",
+                challenge: "Calculate the cost of a trip for 40 students at a cost of 50 pounds per individual in developer box."
+            },
+            {
+                title: "32. Movie Ticket Sales Calculations 🎬",
+                level: "Beginner",
+                code: `console.log("Cinema Tickets = " + (4 * 100));`,
+                concept: "Applying visual math programming to automate box office platforms and ticket purchasing systems.",
+                realWorld: "Buying 4 premium tickets for your family to watch a sci-fi film, ticket price being 100.",
+                breakdown: ["Multiplies 4 by 100 to produce 400 inside parentheses, then merges it cleanly with the text."],
+                mental: "Automatic ticket systems perform these operations millions of times per day without single penny error.",
+                mistake: "Placing quotation marks around numbers inside parentheses, turning it into a text string failure.",
+                pro: "Keep data values clear and separate to build highly reliable commercial applications.",
+                challenge: "Raise ticket price to 150 and observe the instant automatic total cost recalculation."
+            },
+            {
+                title: "33. Variable Definition Engineering (var) 📦",
+                level: "Beginner",
+                code: `var age = 15;\nconsole.log(age);`,
+                concept: "Using the keyword 'var' to build a named virtual box in memory that stores data.",
+                realWorld: "Like putting your belongings inside a labeled storage box to retrieve whenever you want.",
+                breakdown: ["We created a box named age and stored the number 15 inside it.", "In the second line, we printed contents of box."],
+                mental: "Variables allow us to remember data and call it by name instead of typing raw values repeatedly.",
+                mistake: "Calling a variable that does not exist or typing its name with incorrect spelling.",
+                pro: "Variable names should be clear and expressive of what is inside them.",
+                challenge: "Change the variable value to 16 to simulate your transition to the next grade level."
+            },
+            {
+                title: "34. Building Named Grade Boxes 🗃️",
+                level: "Beginner",
+                code: `var score = 90;\nconsole.log(score);`,
+                concept: "Confirming variable declarations to handle academic grades and results dynamically.",
+                realWorld: "A database reserving a box for each student containing their score in the final exam.",
+                breakdown: ["The variable score is declared with initial value 90, then printed smoothly."],
+                mental: "Variables are the foundational pillars upon which all dynamic applications are constructed.",
+                mistake: "Starting a variable name with a number like var 1score; this is strictly illegal.",
+                pro: "Variable names can contain letters, numbers, and underscores, but must start with a letter.",
+                challenge: "Modify initial score to 99 and celebrate your progress in the browser console."
+            },
+            {
+                title: "35. Storing Dynamic Temperature Values 🌡️",
+                level: "Beginner",
+                code: `var temp = 24;\nconsole.log(temp);`,
+                concept: "Using variables to store changing environmental metrics coming from weather stations.",
+                realWorld: "The weather application updates the 'temp' variable content every hour automatically.",
+                breakdown: ["We reserved a storage block named temp, assigned it 24, and requested its output."],
+                mental: "Values inside variables are flexible and can change while program is running.",
+                mistake: "Placing quotation marks around variable names inside console.log like console.log(\"temp\").",
+                pro: "Printing a variable name with quotes outputs name text itself, not its hidden inner content.",
+                challenge: "Remove quotes if you added them, change value to 30, and observe the live difference."
+            },
+            {
+                title: "36. Creating Modern Constants (let) 🔒",
+                level: "Beginner",
+                code: `let speed = 120;\nconsole.log(speed);`,
+                concept: "Using the modern keyword 'let' which provides safer and better data scoping than old 'var'.",
+                realWorld: "Tracking car speed limit on highways inside smart navigation systems like Google Maps.",
+                breakdown: ["let declares a modern variable named speed with a starting value of 120."],
+                mental: "'let' is the standard preferred choice for professional developers in modern JavaScript.",
+                mistake: "Redeclaring the same variable name using let twice in same block.",
+                pro: "'let' protects your variables from overlapping or accidental replacement errors.",
+                challenge: "Change the speed value to 60 inside the editor to simulate entering a residential area."
+            },
+            {
+                title: "37. Defining Player Health Variables 🛡️",
+                level: "Beginner",
+                code: `let health = 100;\nconsole.log(health);`,
+                concept: "Employing 'let' to configure life bars and vital status inside game scripts.",
+                realWorld: "When character is healed or damaged, 'health' variable value increases or decreases.",
+                breakdown: ["Modern variable health initialized to 100, then outputted to visual controller dashboard."],
+                mental: "Data management via let provides stability to complex real-time game loops.",
+                mistake: "Using keywords like let as variable names like let let = 5; this is completely forbidden.",
+                pro: "Reserved system keywords cannot be used for naming your custom variables.",
+                challenge: "Simulate a monster hit by changing health value to 20 and running code."
+            },
+            {
+                title: "38. Tracking Real-Time Financial Prices 💰",
+                level: "Beginner",
+                code: `let price = 500;\nconsole.log(price);`,
+                concept: "Managing item prices inside shopping cart mechanisms dynamically using modern variables.",
+                realWorld: "Changing price item on Amazon during Black Friday discounts instantly.",
+                breakdown: ["Variable price holds the number 500 and outputs it cleanly to check integrity."],
+                mental: "Variables shield the interface from needing complete code rewrites when prices change.",
+                mistake: "Forgetting to write assignment operator (=) between variable name and its value.",
+                pro: "The (=) sign means 'assignment' (storing right value inside left container), not mathematical balance.",
+                challenge: "Apply a discount by changing price value to 400 and testing execution."
+            },
+            {
+                title: "39. Overwriting Variable Values 🔄",
+                level: "Beginner",
+                code: `let energy = 100;\nenergy = 80;\nconsole.log(energy);`,
+                concept: "Learning how to change the stored content inside a variable without declaring it again.",
+                realWorld: "Your phone battery decreasing from 100% to 80% as you use it.",
+                breakdown: ["We created energy with 100.", "We replaced it with 80 on next line.", "Printed value is final updated 80."],
+                mental: "The computer executes line by line, so latest value assigned overrides any previous history.",
+                mistake: "Rewriting the keyword 'let' when updating value like let energy = 80; this causes a crash.",
+                pro: "Keywords are used only upon first creation; update values by using name directly.",
+                challenge: "Add a third line changing energy to 50, then run to verify sequential execution."
+            },
+            {
+                title: "40. Grand Graduation of Basics 🎓🚀",
+                level: "Beginner",
+                code: `let points = 10;\npoints = points + 5;\nconsole.log(points);`,
+                concept: "Mastering advanced value updates by adding new points to old variable contents.",
+                realWorld: "Adding 5 bonus points to your current score panel after defeating a mini boss.",
+                breakdown: ["points starts at 10.", "We told computer: make new points equal old points (10) plus 5.", "Result becomes 15."],
+                mental: "This statement reads as 'evaluate right side first, then store result in left variable'.",
+                mistake: "Panicking from seeing points on both sides; it is standard practice to update records.",
+                pro: "This is the core foundation for creating loops and counters in all advanced software systems.",
+                challenge: "Change 5 to 90 and make your points shoot up to 100 to complete the learning journey proudly!"
             }
         ];
 
-        // --- Rest of the code logic remains fully intact and functional ---
-        let currentLessonIdx = 0;
-        let currentQuizIdx = 0;
-        let score = 0;
+        const quizData = [
+            { q: "How do you write a single-line comment in JavaScript?", status: ["// Comment", "", "/* Comment */", "' Comment"], ans: 0 },
+            { q: "Which command prints messages to the developer dashboard console?", status: ["print()", "console.log()", "document.write()", "terminal.show()"], ans: 1 },
+            { q: "What is the output of console.log(\"JavaScript\");?", status: ["undefined", "Error", "JavaScript", "\"JavaScript\""], ans: 2 },
+            { q: "What is the correct way to print the number 100 as a real numerical value?", status: ["console.log(100);", "console.log(\"100\");", "console.log('100');", "console.log({100});"], ans: 0 },
+            { q: "What data type is a number wrapped inside quotation marks like \"2026\"?", status: ["Number", "Boolean", "String", "Null"], ans: 2 },
+            { q: "What is the output of console.log(5 + 3);?", status: ["53", "8", "5 + 3", "Error"], ans: 1 },
+            { q: "What is the output of console.log(\"5\" + 3);?", status: ["8", "53", "Error", "undefined"], ans: 1 },
+            { q: "Which symbol represents the multiplication operator in JavaScript?", status: ["x", "X", "*", "÷"], ans: 2 },
+            { q: "Which symbol represents the division operator in JavaScript?", status: ["\\", "/", "÷", "%%"], ans: 1 },
+            { q: "What is the output of console.log(20 / 5);?", status: ["4", "20/5", "100", "5"], ans: 0 },
+            { q: "What is the output of console.log(100 / 0);?", status: ["0", "Error", "Infinity", "undefined"], ans: 2 },
+            { q: "What does the process of Concatenation mean?", status: ["Subtracting numbers", "Dividing variables", "Pasting text strings together", "Deleting comments"], ans: 2 },
+            { q: "What is the output of console.log(\"Score = \" + 95);?", status: ["Score = 95", "95", "Score95", "Error"], ans: 0 },
+            { q: "What is the output of console.log(\"Total: \" + 2 + 1);?", status: ["Total: 3", "Total: 21", "Error", "Total: 2 + 1"], ans: 1 },
+            { q: "What is the output of console.log(\"Total: \" + (2 + 1));?", status: ["Total: 21", "Total: 3", "Total: 2 + 1", "Error"], ans: 1 },
+            { q: "Which keyword is used to declare a modern, safe block-scoped variable?", status: ["var", "let", "constant", "define"], ans: 1 },
+            { q: "Which of the following is an INVALID variable name?", status: ["let score1 = 10;", "let _score = 10;", "let 1score = 10;", "let score_1 = 10;"], ans: 2 },
+            { q: "What is the output of the following code:\nlet x = 10;\nx = 20;\nconsole.log(x);", status: ["10", "20", "30", "Error"], ans: 1 },
+            { q: "What is the output of the following code:\nlet p = 5;\np = p + 2;\nconsole.log(p);", status: ["5", "2", "7", "p+2"], ans: 2 },
+            { q: "What happens if you type Console.log() with a capital C?", status: ["It works normally", "It prints in bold", "It causes a ReferenceError", "It creates a comment"], ans: 2 },
+            { q: "What is the output of console.log(10 - 4);?", status: ["14", "6", "10-4", "-6"], ans: 1 },
+            { q: "What is the output of console.log(\"Page \" + 12);?", status: ["Page 12", "Page12", "12", "Error"], ans: 0 },
+            { q: "Which character is used as a decimal separator in JavaScript numbers?", status: [",", ".", ";", "/"], ans: 1 },
+            { q: "Can you use JavaScript reserved keywords (like let or var) as variable names?", status: ["Yes, always", "No, never", "Only inside comments", "Only with numbers"], ans: 1 },
+            { q: "What is the output of console.log(3 * 4);?", status: ["7", "12", "34", "3*4"], ans: 1 },
+            { q: "What is the output of console.log(\"A\" + \"B\");?", status: ["AB", "A B", "Error", "undefined"], ans: 0 },
+            { q: "What is the primary purpose of writing comments in code?", status: ["To speed up execution", "To explain code to developers", "To change variable values", "To create alert boxes"], ans: 1 },
+            { q: "What is the output of console.log(100 - 25 - 5);?", status: ["80", "70", "75", "100"], ans: 1 },
+            { q: "What is the output of: let energy = 100; console.log(\"energy\");?", status: ["100", "energy", "Error", "undefined"], ans: 1 },
+            { q: "What is the output of console.log(12 * 4);?", status: ["48", "36", "16", "24"], ans: 0 },
+            { q: "Which operator is evaluated first: addition (+) or multiplication (*)?", status: ["Addition", "Multiplication", "They have equal priority", "From right to left always"], ans: 1 },
+            { q: "What is the output of console.log(2 + 3 * 4);?", status: ["20", "14", "24", "18"], ans: 1 },
+            { q: "What is the output of console.log((2 + 3) * 4);?", status: ["14", "20", "24", "11"], ans: 1 },
+            { q: "What type of data is true/false in JavaScript?", status: ["String", "Number", "Boolean", "Object"], ans: 2 },
+            { q: "What is the output of console.log(40 / 10);?", status: ["4", "40", "10", "0"], ans: 0 },
+            { q: "What happens to code written inside a multi-line comment /* ... */?", status: ["It runs faster", "It is completely ignored", "It causes an error", "It highlights automatically"], ans: 1 },
+            { q: "What is the output of: let price; console.log(price);?", status: ["null", "undefined", "0", "Error"], ans: 1 },
+            { q: "What is the output of console.log(\"Hi \" + \"Student\");?", status: ["HiStudent", "Hi Student", "Hi+Student", "Error"], ans: 1 },
+            { q: "Which statement is true about JavaScript?", status: ["It is case-sensitive", "It ignores all spaces completely", "It requires semicolons to run", "It cannot calculate decimals"], ans: 0 },
+            { q: "What is the output of console.log(50 - 10 * 2);?", status: ["80", "30", "40", "20"], ans: 1 },
+            { q: "What is the output of: let n = 1; n += 5; console.log(n);?", status: ["1", "5", "6", "15"], ans: 2 },
+            { q: "What is the output of console.log(100); if written inside comments?", status: ["100", "Prints nothing", "Error", "undefined"], ans: 1 },
+            { q: "What is the output of console.log(9.5);?", status: ["9", "5", "9.5", "Error"], ans: 2 },
+            { q: "What does console.log(\"10 * 2\"); print?", status: ["20", "10 * 2", "Error", "undefined"], ans: 1 },
+            { q: "What is the output of console.log(81 / 9);?", status: ["8", "9", "81", "1"], ans: 1 },
+            { q: "Which symbol is the assignment operator in JavaScript?", status: ["==", "=", "===", "->"], ans: 1 },
+            { q: "What is the output of: let title = \"Mister\"; console.log(title);?", status: ["title", "Mister", "\"Mister\"", "Error"], ans: 1 },
+            { q: "What is the output of console.log(100 + 50);?", status: ["150", "10050", "50", "Error"], ans: 0 },
+            { q: "What is the output of console.log(36 / 6);?", status: ["6", "12", "36", "0"], ans: 0 },
+            { q: "What is the ultimate goal of completing all 40 Mr. Robot Academy points?", status: ["Just reading", "Systematic mastery of foundational JS", "Memorization", "Deleting scripts"], ans: 1 }
+        ];
+
+        let currentLessonIndex = 0;
+        let currentQuizIndex = 0;
         let studentName = "";
+        let studentAnswers = new Array(quizData.length).fill(null);
         let timerInterval = null;
-        let timeLeft = 3600; // 60 minutes
-        let quizQuestions = [];
-        let userAnswers = [];
+        let timeLeft = 60 * 60; 
 
-        // Generate Quiz Questions based on Lessons to guarantee a 50-item matching architecture
-        function generateQuizData() {
-            let list = [];
-            // Duplicate patterns with variation to securely reach 50 unique conceptual questions
-            for(let i=0; i<25; i++) {
-                let l = lessonsData[i];
-                list.push({
-                    id: i + 1,
-                    question: `What is the expected result or primary behavior of this code block?\n\n${l.code}`,
-                    options: [
-                        `Outputs "${l.code.includes('console.log') ? 'Evaluated output' : 'Nothing'}" correctly according to rules.`,
-                        `Throws an immediate syntax error crash.`,
-                        `Triggers an infinite background processing loop.`,
-                        `Deletes the entire containing layout configuration.`
-                    ],
-                    correct: 0,
-                    lessonRef: l
-                });
-            }
-            // Generate secondary variations to fully populate questions 26-50
-            for(let i=0; i<25; i++) {
-                let l = lessonsData[i];
-                list.push({
-                    id: i + 26,
-                    question: `In reference to "${l.title.split('. ')[1]}", which statement is absolutely TRUE?`,
-                    options: [
-                        `The standard workflow matches this principle: ${l.concept}`,
-                        `This concept can only run on specialized supercomputer networks.`,
-                        `Using this approach breaks security layers instantly.`,
-                        `This command syntax has been completely deprecated globally.`
-                    ],
-                    correct: 0,
-                    lessonRef: l
-                });
-            }
-            return list;
-        }
-
-        quizQuestions = generateQuizData();
-
-        function renderLesson(idx) {
-            const lesson = lessonsData[idx];
-            document.getElementById("lesson-progress").innerText = `Lesson ${idx + 1} of ${lessonsData.length}`;
+        function renderLesson() {
+            const lesson = lessonsData[currentLessonIndex];
+            document.getElementById('lesson-progress').innerText = `Lesson ${currentLessonIndex + 1} of ${lessonsData.length}`;
             
-            let breakdownHTML = '';
-            lesson.breakdown.forEach(item => { breakdownHTML += `<li>${item}</li>`; });
+            let html = `
+                <div class="interactive-tab active">
+                    <div class="interactive-tab-header">${lesson.title} <span class="badge">${lesson.level}</span></div>
+                    <div class="interactive-tab-content">
+                        <div class="info-block"><b>Core Concept:</b> ${lesson.concept}</div>
+                        <div class="info-block"><b>Real-World Analogy:</b> ${lesson.realWorld}</div>
+                        
+                        <div class="editor-container">
+                            <div class="editor-header">
+                                <span>⚡ Live Interactive Workspace</span>
+                                <button class="btn btn-check" style="padding: 4px 10px; margin:0; font-size:0.8rem;" onclick="runLiveCode()">Run Code ▶</button>
+                            </div>
+                            <textarea id="live-code-editor" class="code-editor" spellcheck="false">${lesson.code}</textarea>
+                            <div class="console-title">Console Window Output:</div>
+                            <div id="live-console-output" class="console-output">> Code loaded. Click Run to execute...</div>
+                        </div>
 
-            const html = `
-                <h3>${lesson.title} <span class="badge" style="background-color:#0366d6; color:white;">${lesson.level}</span></h3>
-                
-                <div class="editor-container">
-                    <div class="editor-header">
-                        <span>main.js</span>
-                        <button class="btn" style="padding:4px 10px; margin:0; font-size:0.8rem;" onclick="runLessonCode(${idx})">Run Code ▶</button>
-                    </div>
-                    <textarea id="lesson-code-input" class="code-editor" spellcheck="false">${lesson.code}</textarea>
-                    <div class="console-title">Execution Console Output:</div>
-                    <div id="lesson-console-out" class="console-output">> Ready to run...</div>
-                </div>
-
-                <div class="info-block">
-                    <strong>💡 Conceptual Core:</strong> ${lesson.concept}
-                </div>
-                <div class="info-block">
-                    <strong>🌍 Real-World Application:</strong> ${lesson.realWorld}
-                </div>
-
-                <strong>🔍 Code Breakdown Walkthrough:</strong>
-                <ul class="breakdown-list">${breakdownHTML}</ul>
-
-                <div style="display:grid; grid-template-columns: 1fr 1fr; gap:15px; margin-top:15px;">
-                    <div class="interactive-tab">
-                        <div class="interactive-tab-header" onclick="toggleTab(this)">🧠 Mental Map</div>
-                        <div class="interactive-tab-content">${lesson.mental}</div>
-                    </div>
-                    <div class="interactive-tab">
-                        <div class="interactive-tab-header" style="color:var(--danger-color);" onclick="toggleTab(this)">⚠️ Common Mistake</div>
-                        <div class="interactive-tab-content">${lesson.mistake}</div>
-                    </div>
-                    <div class="interactive-tab">
-                        <div class="interactive-tab-header" style="color:var(--success-color);" onclick="toggleTab(this)">⭐ Pro Tip</div>
-                        <div class="interactive-tab-content">${lesson.pro}</div>
-                    </div>
-                    <div class="interactive-tab">
-                        <div class="interactive-tab-header" style="color:var(--warning-color);" onclick="toggleTab(this)">🚀 Challenge Mode</div>
-                        <div class="interactive-tab-content">${lesson.challenge}</div>
+                        <div class="info-block challenge"><b>💡 Student Challenge:</b> ${lesson.challenge}</div>
+                        
+                        <h4 style="margin-bottom:5px;">Line-by-Line Breakdown:</h4>
+                        <ul class="breakdown-list">
+                            ${lesson.breakdown.map(b => `<li>${b}</li>`).join('')}
+                        </ul>
+                        <div class="info-block"><b>🧠 Mental Model:</b> ${lesson.mental}</div>
+                        <div class="info-block mistake"><b>⚠️ Common Mistake:</b> ${lesson.mistake}</div>
+                        <div class="info-block" style="border-left-color: var(--success-color); background-color: rgba(46,164,79,0.1);"><b>🚀 Pro Tip:</b> ${lesson.pro}</div>
                     </div>
                 </div>
             `;
-            document.getElementById("lesson-content-area").innerHTML = html;
+            document.getElementById('lesson-content-area').innerHTML = html;
             
-            document.getElementById("prev-lesson-btn").disabled = (idx === 0);
-            document.getElementById("next-lesson-btn").innerText = (idx === lessonsData.length - 1) ? "Proceed to Evaluation 📝" : "Next Lesson ➡";
+            document.getElementById('prev-lesson-btn').disabled = (currentLessonIndex === 0);
+            document.getElementById('next-lesson-btn').disabled = (currentLessonIndex === lessonsData.length - 1);
         }
 
-        function runLessonCode(idx) {
-            const userEnteredCode = document.getElementById("lesson-code-input").value;
-            const outBox = document.getElementById("lesson-console-out");
-            outBox.style.color = "#58a6ff";
+        function navigateLesson(dir) {
+            currentLessonIndex += dir;
+            if (currentLessonIndex < 0) currentLessonIndex = 0;
+            if (currentLessonIndex >= lessonsData.length) currentLessonIndex = lessonsData.length - 1;
+            renderLesson();
+        }
+
+        function runLiveCode() {
+            const code = document.getElementById('live-code-editor').value;
+            const consoleOutputElement = document.getElementById('live-console-output');
             
-            // Smart safe parsing simulation for basic lessons
-            if(userEnteredCode.includes("console.log")) {
-                try {
-                    let match = userEnteredCode.match(/console\.log\(([^)]+)\)/);
-                    if(match && match[1]) {
-                        let evalTarget = match[1].trim();
-                        // Handle simple string printing
-                        if((evalTarget.startsWith('"') && evalTarget.endsWith('"')) || (evalTarget.startsWith("'") && evalTarget.endsWith("'"))) {
-                            outBox.innerText = evalTarget.substring(1, evalTarget.length - 1);
-                        } else {
-                            // Safe math calculation evaluation context
-                            let computed = Function(`return (${evalTarget})`)();
-                            outBox.innerText = computed !== undefined ? computed : "undefined";
-                        }
-                    } else {
-                        outBox.innerText = "SyntaxError: Unexpected token code configuration.";
-                        outBox.style.color = "var(--danger-color)";
-                    }
-                } catch(e) {
-                    outBox.innerText = "Error: " + e.message;
-                    outBox.style.color = "var(--danger-color)";
+            let logs = [];
+            const originalLog = console.log;
+            console.log = function(...args) {
+                logs.push(args.map(arg => typeof arg === 'object' ? JSON.stringify(arg) : arg).join(' '));
+                originalLog.apply(console, args);
+            };
+
+            try {
+                eval(code);
+                console.log = originalLog;
+                if(logs.length === 0) {
+                    consoleOutputElement.innerText = "> Code ran successfully, but produced no console outputs.";
+                } else {
+                    consoleOutputElement.innerText = logs.join('\n');
                 }
-            } else if (userEnteredCode.startsWith("//") && !userEnteredCode.includes("\n")) {
-                outBox.innerText = "[Greyed Empty Console - Comments are safely ignored]";
-                outBox.style.color = "#8b949e";
-            } else {
-                outBox.innerText = "> Program executed with no visible console output streams.";
+            } catch (err) {
+                console.log = originalLog;
+                consoleOutputElement.style.color = "var(--danger-color)";
+                consoleOutputElement.innerText = `[Execution Error]: ${err.message}`;
+                setTimeout(() => { consoleOutputElement.style.color = "#58a6ff"; }, 4000);
             }
-        }
-
-        function toggleTab(headerElement) {
-            headerElement.parentElement.classList.toggle("active");
-        }
-
-        function navigateLesson(step) {
-            if(step === 1 && currentLessonIdx === lessonsData.length - 1) {
-                document.getElementById("quiz-setup").scrollIntoView({ behavior: 'smooth' });
-                return;
-            }
-            currentLessonIdx += step;
-            renderLesson(currentLessonIdx);
-        }
-
-        function startTimer() {
-            document.getElementById("timer-box").style.display = "block";
-            timerInterval = setInterval(() => {
-                timeLeft--;
-                let mins = Math.floor(timeLeft / 60);
-                let secs = timeLeft % 60;
-                document.getElementById("timer-display").innerText = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
-                if(timeLeft <= 0) {
-                    clearInterval(timerInterval);
-                    alert("Time is completely up! Submitting your quiz evaluation automatically.");
-                    submitQuiz();
-                }
-            }, 1000);
         }
 
         function startQuiz() {
-            const nameInput = document.getElementById("student-name-input").value.trim();
-            if(!nameInput) {
-                alert("Please enter your full name before starting the quiz evaluation.");
+            const nameInput = document.getElementById('student-name-input').value.trim();
+            if (!nameInput) {
+                alert("Please type your full name first before starting the quiz.");
                 return;
             }
             studentName = nameInput;
-            document.getElementById("quiz-setup").style.display = "none";
-            document.getElementById("lessons-section").style.display = "none";
-            document.getElementById("quiz-container").style.display = "block";
-            startTimer();
-            renderQuestion(currentQuizIdx);
-        }
-
-        function renderQuestion(idx) {
-            const q = quizQuestions[idx];
-            document.getElementById("quiz-progress").innerText = `Question ${idx + 1} of ${quizQuestions.length}`;
-            document.getElementById("feedback-area").innerHTML = "";
+            document.getElementById('quiz-setup').style.display = 'none';
+            document.getElementById('quiz-container').style.display = 'block';
             
-            let optionsHTML = '';
-            // Render options mixed with custom scrambled layouts safely if desired, showing base index mapping
-            q.options.forEach((opt, oIdx) => {
-                let itemClass = "option-item";
-                let checkedStr = "";
-                if(userAnswers[idx] !== undefined && userAnswers[idx] === oIdx) {
-                    checkedStr = "checked";
-                }
-                optionsHTML += `
-                    <li class="${itemClass}" onclick="selectOption(${oIdx})">
-                        <input type="radio" name="q-opt" id="opt-${oIdx}" value="${oIdx}" ${checkedStr} onclick="event.stopPropagation(); selectOption(${oIdx});">
-                        <label for="opt-${oIdx}" onclick="event.stopPropagation(); selectOption(${oIdx});">${opt}</label>
-                    </li>
-                `;
-            });
-
-            document.getElementById("dynamic-quiz-area").innerHTML = `
-                <p style="font-size:1.1rem; white-space: pre-wrap; font-family:'Fira Code', monospace; background:#21262d; padding:15px; border-radius:6px;">${q.question}</p>
-                <ul class="options-list">${optionsHTML}</ul>
-            `;
-
-            document.getElementById("prev-quiz-btn").disabled = (idx === 0);
-            document.getElementById("next-quiz-btn").disabled = (idx === quizQuestions.length - 1);
+            document.getElementById('timer-box').style.display = 'block';
+            startTimer();
+            
+            renderQuizQuestion();
         }
 
-        function selectOption(oIdx) {
-            userAnswers[currentQuizIdx] = oIdx;
-            const items = document.querySelectorAll(".option-item");
-            items.forEach((el, i) => {
-                if(i === oIdx) {
-                    el.querySelector("input").checked = true;
+        function startTimer() {
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    alert("Time is up! The quiz will be automatically submitted now.");
+                    submitQuiz();
+                    return;
                 }
-            });
+                let mins = Math.floor(timeLeft / 60);
+                let secs = timeLeft % 60;
+                document.getElementById('timer-display').innerText = 
+                    `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+            }, 1000);
+        }
+
+        function renderQuizQuestion() {
+            const quiz = quizData[currentQuizIndex];
+            document.getElementById('quiz-progress').innerText = `Question ${currentQuizIndex + 1} of ${quizData.length}`;
+            
+            let html = `
+                <div style="font-size:1.2rem; margin-bottom:15px; white-space: pre-wrap; background:#0d1117; padding:15px; border-radius:6px; border:1px solid var(--border-color); font-family:'Fira Code', monospace; direction:ltr; text-align:left;">${quiz.q}</div>
+                <ul class="options-list">
+                    ${quiz.status.map((opt, i) => `
+                        <li class="option-item" id="opt-item-${i}" onclick="selectOption(${i})">
+                            <input type="radio" name="quiz-opt" id="opt-${i}" value="${i}" ${studentAnswers[currentQuizIndex] === i ? 'checked' : ''}>
+                            <label for="opt-${i}" style="cursor:pointer; width:100%; display:inline-block; margin-left:10px; text-align:left; direction:ltr;">${opt}</label>
+                        </li>
+                    `).join('')}
+                </ul>
+            `;
+            document.getElementById('dynamic-quiz-area').innerHTML = html;
+            document.getElementById('feedback-area').innerHTML = "";
+            
+            document.getElementById('prev-quiz-btn').disabled = (currentQuizIndex === 0);
+            document.getElementById('next-quiz-btn').disabled = (currentQuizIndex === quizData.length - 1);
+        }
+
+        function selectOption(index) {
+            studentAnswers[currentQuizIndex] = index;
+            const radios = document.getElementsByName('quiz-opt');
+            radios.forEach(r => r.checked = false);
+            document.getElementById(`opt-${index}`).checked = true;
+        }
+
+        function navigateQuiz(dir) {
+            currentQuizIndex += dir;
+            if (currentQuizIndex < 0) currentQuizIndex = 0;
+            if (currentQuizIndex >= quizData.length) currentQuizIndex = quizData.length - 1;
+            renderQuizQuestion();
         }
 
         function checkCurrentAnswer() {
-            if(userAnswers[currentQuizIdx] === undefined) {
-                document.getElementById("feedback-area").innerHTML = `<div class="feedback-msg" style="color:var(--danger-color);">⚠️ Please choose an answer option first!</div>`;
+            const selected = studentAnswers[currentQuizIndex];
+            if (selected === null) {
+                document.getElementById('feedback-area').innerHTML = `<p class="feedback-msg" style="color:var(--warning-color);">⚠️ Please select an answer option first to evaluate!</p>`;
                 return;
             }
-            const q = quizQuestions[currentQuizIdx];
-            const items = document.querySelectorAll(".option-item");
             
-            items.forEach((el, i) => {
-                el.classList.remove("correct", "wrong");
-                if(i === q.correct) el.classList.add("correct");
-                else if(i === userAnswers[currentQuizIdx]) el.classList.add("wrong");
-            });
-
-            if(userAnswers[currentQuizIdx] === q.correct) {
-                document.getElementById("feedback-area").innerHTML = `<div class="feedback-msg" style="color:var(--success-color);">🎯 Excellent! Correct Answer.</div>`;
+            const quiz = quizData[currentQuizIndex];
+            if (selected === quiz.ans) {
+                document.getElementById(`opt-item-${selected}`).classList.add('correct');
+                document.getElementById('feedback-area').innerHTML = `<p class="feedback-msg" style="color:var(--success-color);">🎉 Excellent! Correct Answer ✔</p>`;
             } else {
-                document.getElementById("feedback-area").innerHTML = `<div class="feedback-msg" style="color:var(--danger-color);">❌ Incorrect choice. The first option is the correct logic path.</div>`;
+                document.getElementById(`opt-item-${selected}`).classList.add('wrong');
+                document.getElementById(`opt-item-${quiz.ans}`).classList.add('correct');
+                document.getElementById('feedback-area').innerHTML = `<p class="feedback-msg" style="color:var(--danger-color);">❌ Incorrect Answer. The marked green option is correct.</p>`;
             }
-        }
-
-        function navigateQuiz(step) {
-            currentQuizIdx += step;
-            renderQuestion(currentQuizIdx);
         }
 
         function submitQuiz() {
             clearInterval(timerInterval);
-            score = 0;
-            quizQuestions.forEach((q, i) => {
-                if(userAnswers[i] === q.correct) {
-                    score++;
+            document.getElementById('timer-box').style.display = 'none';
+
+            let finalScore = 0;
+            const totalQuestions = quizData.length;
+
+            quizData.forEach((quiz, index) => {
+                if (studentAnswers[index] === quiz.ans) {
+                    finalScore++;
                 }
             });
-
-            const finalPercent = Math.round((score / quizQuestions.length) * 100);
-            document.getElementById("quiz-container").style.display = "none";
-            document.getElementById("result-container").style.display = "block";
             
-            document.getElementById("score-summary").innerHTML = `
-                🎉 Congratulations <b>${studentName}</b>!<br>
-                You finished the evaluation framework processing. You answered <b>${score}</b> out of <b>${quizQuestions.length}</b> questions correctly.
-            `;
+            let percentage = Math.round((finalScore / totalQuestions) * 100);
             
-            document.getElementById("cert-name").innerText = studentName;
-            document.getElementById("cert-score").innerText = `Final Score: ${finalPercent}%`;
-            document.getElementById("result-container").scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('quiz-container').style.display = 'none';
+            document.getElementById('result-container').style.display = 'block';
+            document.getElementById('score-summary').innerHTML = `You have correctly answered <b>${finalScore}</b> out of <b>${totalQuestions}</b> questions with a success rate of <b>${percentage}%</b>.`;
+            
+            document.getElementById('cert-name').innerText = studentName;
+            document.getElementById('cert-score').innerText = `With Excellence Rating: ${percentage}%`;
         }
 
         function shareToWhatsApp() {
-            const finalPercent = Math.round((score / quizQuestions.length) * 100);
-            const msg = `Hello Eng. Andrew Magdy, I have successfully finished my JavaScript evaluation workflow on the Mr. Robot Academy portal!\n\n*Student Name:* ${studentName}\n*Core Grade Score:* ${finalPercent}%\n*Correct Solves:* ${score}/50\n\n🤖 Certified verification logged successfully!`;
-            const url = `https://api.whatsapp.com/send?text=${encodeURIComponent(msg)}`;
-            window.open(url, '_blank');
+            const targetPhone = "201555772562";
+            const currentScore = document.getElementById('cert-score').innerText.split(': ')[1];
+            const message = `Hello Eng. / Andrew, I am the student: ${studentName}.\nThis is my final interactive report performance pass, clearing the course modules with a score of ${currentScore}! 🎉🤖`;
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://api.whatsapp.com/send?phone=${targetPhone}&text=${encodedMessage}`;
+            window.open(whatsappUrl, '_blank');
         }
 
-        // Initialize First Lesson Workflow Layout View
-        renderLesson(currentLessonIdx);
+        window.onload = function() {
+            renderLesson();
+        };
     </script>
 </body>
 </html>
